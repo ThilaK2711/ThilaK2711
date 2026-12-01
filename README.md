@@ -32,5 +32,5 @@
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ## 📊 GitHub Stats:
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=false)
+![GitHub Streak](https://streak-stats.demolab.com?user=ThilaK2711&theme=github-dark&hide_border=false)
 
