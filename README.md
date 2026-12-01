@@ -4,7 +4,7 @@
 💬 Ask me about anything
 
 ## 🌐 Socials:
-[![LinkedIn]( https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/lingesweran-thilakshan-390253350/))
+[![LinkedIn]( https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lingesweran-thilakshan-390253350/)
 
 ## 💻 Tech Stack:
 ![C#](https://img.shields.io/badge/-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
