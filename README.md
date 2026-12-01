@@ -1,7 +1,6 @@
 ## 💫 About Me:
-🔭 I'm currently pursuing BSc in Software Engineering at *Your University*  
+🔭 I'm currently pursuing BSc in Software Engineering at SLIIT  
 👯 I'm looking to collaborate on learning together  
-🌱 I'm currently learning React and .NET  
 💬 Ask me about anything
 
 ## 🌐 Socials:
@@ -35,4 +34,3 @@
 ## 📊 GitHub Stats:
 ![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=false)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark)
